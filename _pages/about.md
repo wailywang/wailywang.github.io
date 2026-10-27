@@ -43,4 +43,4 @@ I am currently a Master of Engineering (by Research) student at the College of C
 # Academic Services {#academic-services}
 
 - Organizing Committee Member for [ICASSP 2027 – ADD 2026: The Third Audio Deepfake Detection Challenge](http://addchallenge.cn/add2026).
-- Conference reviewer for ICASSP(26, 27), AAAI(27).s
+- Conference reviewer for ICASSP(26, 27), AAAI(27).
