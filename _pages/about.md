@@ -46,3 +46,10 @@ I am currently a Master of Engineering (by Research) student at the College of C
 
 - Organizing Committee Member for [ICASSP 2027 – ADD 2026: The Third Audio Deepfake Detection Challenge](http://addchallenge.cn/add2026).
 - Conference reviewer for ICASSP(26, 27), AAAI(27).
+
+# Interests {}
+
+Beyond my current research, I'm also interested in **AI for Sports**.
+No publications in this area yet, but it's something I'd love to explore in my spare time.
+
+Inspired by [Enzo Li](https://www.linkedin.com/in/enzoli/) and the research of [Jiayuan Rao](https://jyrao.github.io/).
